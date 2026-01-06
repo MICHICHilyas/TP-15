@@ -15,5 +15,19 @@ mvn spring-boot:run
 # GraphiQL: http://localhost:8080/graphiql
 ```
 
+## 📸 Captures d'écran
+
+### Interface GraphiQL
+![GraphiQL](img.png)
+
+### Query - Liste des données
+![Query](img_1.png)
+
+### Mutation - Création
+![Mutation](img_2.png)
+
+### Schéma GraphQL
+![Schema](img_3.png)
+
 ---
 *Projet réalisé par Ilyas MICHICH - Janvier 2026*
